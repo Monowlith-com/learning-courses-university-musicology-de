@@ -2,9 +2,9 @@
 document_id: university_musicology_de:_introduction
 series_id: university_musicology_de:_index
 series_part: 1
-document_version: 1.0.0
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Einführung – Musikwissenschaft
 author: Stephan Kühn
 document_type: Einführung
@@ -33,7 +33,7 @@ Musikwissenschaft untersucht Musik als klingende, historische, soziale und kultu
 
 ## Entwicklung und Relevanz {#S2}
 
-Die Erforschung schriftlicher Überlieferung, mündlicher Traditionen und musikalischer Institutionen entwickelte sich zu einem interdisziplinären Feld. Digitale Verfahren ergänzen heute das analytische Hören und die historische Arbeit.
+Musik prägt Rituale, Erinnerungen, soziale Beziehungen und öffentliche Kultur. Ihre Erforschung hilft, Überlieferung zu erhalten und unterschiedliche musikalische Wertungen zu verstehen, ohne eine Kultur zum Maßstab aller anderen zu machen. Aus der Erforschung schriftlicher Überlieferung, mündlicher Traditionen und musikalischer Institutionen entwickelte sich ein interdisziplinäres Feld.
 
 ## Leitfragen {#S3}
 
@@ -41,13 +41,21 @@ Wie wird Klang organisiert? Was sagen Notation und Aufführung über eine musika
 
 ## Methoden {#S4}
 
-Wir nutzen eigene Tonfolgen und Rhythmusmodelle, Formanalysen, vergleichende Quellenarbeit sowie illustrative Audio- und Korpusdaten. Historische und kulturelle Deutungen bleiben kontextbezogen.
+Die Musiktheorie fragt nach Tonhöhen, Rhythmen und Formbeziehungen. Historische Musikwissenschaft untersucht die Entstehung, Überlieferung und Rezeption musikalischer Praktiken; Musikethnologie untersucht sie in ihren jeweiligen gesellschaftlichen Zusammenhängen. Systematische Musikwissenschaft bezieht unter anderem Akustik, Wahrnehmung und musikalisches Verhalten ein.
+
+Wir nutzen eigene Tonfolgen und Rhythmusmodelle, Formanalysen, vergleichende Quellenarbeit sowie illustrative Audio- und Korpusdaten. Messungen beschreiben bestimmte Klangmerkmale; Quellenkritik untersucht Herkunft, Entstehung und Perspektive der Belege. Historische und kulturelle Deutungen bleiben kontextbezogen.
 
 ## Anwendungen {#S5}
 
 Anwendungen reichen von Editionen und Archiven über Musikvermittlung bis zur Forschung zu Klang und Rezeption. Der Kurs ersetzt kein Instrumentalstudium, keine Gehörbildungsprüfung und kein betreutes Feldpraktikum.
 
+Akustik und Psychologie erklären physikalische und wahrnehmungsbezogene Aspekte; Geschichte und Anthropologie helfen bei der Deutung von Quellen und sozialen Praktiken. Informatik ermöglicht die algorithmische Erschließung von Musikdaten. Die Fachperspektive verbindet diese Verfahren, ohne den Klang mit seiner kulturellen Bedeutung gleichzusetzen.
+
+Digitale Analysen ergänzen die Arbeit mit Notation und Aufführung. Die Auswahl der Daten, unterschiedliche Notationssysteme und Rechte an Aufnahmen begrenzen jedoch, welche Vergleiche zulässig sind.
+
 ## Kursstart {#S6}
+
+Musikwissenschaft verbindet daher genaue Beschreibung mit begründeter Interpretation. Die folgende Übersicht führt von musikalischen Grundlagen zu historischen, kulturellen und empirischen Fragestellungen.
 
 [Kursübersicht](20-Overview.md)
 
@@ -56,3 +64,4 @@ Anwendungen reichen von Editionen und Archiven über Musikvermittlung bis zur Fo
 - [Universität Heidelberg – Musikwissenschaft Bachelor 25 %](https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/musikwissenschaft/musikwissenschaft-bachelor-25?overlay=menu) · Curriculare Orientierung · Zuletzt abgerufen: 2026-12-02
 - [Universität zu Köln – Profil und Voraussetzungen](https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/bachelor/profil-und-voraussetzungen) · Curriculare Orientierung · Zuletzt abgerufen: 2026-12-02
 - [Universität zu Köln – Studium](https://musikwissenschaft.phil-fak.uni-koeln.de/studium) · Curriculare Orientierung · Zuletzt abgerufen: 2026-12-02
+- [Universität zu Köln – 1-Fach-MA Musikwissenschaft](https://phil-fak.uni-koeln.de/studium/master/master-faecher/musikwissenschaft/1f-ma-musikwissenschaft) · Fachprofil und interdisziplinäre Ansätze · Zuletzt abgerufen: 2026-12-03

@@ -1,10 +1,10 @@
 ---
 document_id: university_musicology_de:_study_path
 series_id: university_musicology_de:_index
-series_part: 27
-document_version: 1.0.0
+series_part: 31
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Studienweg – Musikwissenschaft
 author: Stephan Kühn
 document_type: Studienweg
@@ -42,9 +42,13 @@ Arbeite in der Modulreihenfolge. Prüfe Begriffe, Quellen und gegebenenfalls zen
 7. [Quellen und digitale Methoden](30-M07-L01.md) – Quellenkritik, Edition und Provenienz; Digitale Audiodaten und Spektralanalyse; Korpusforschung und Forschungsdesign
 8. [Anwendungen und Synthese](30-M08-L01.md) – Aufführungspraxis und Interpretation; Musikvermittlung, Ästhetik und Rezeption; Projekt: vergleichende Musikanalyse
 
+9. [M9 – Vertiefende Analyse und Forschung](30-M09-L01.md) — posttonale Analyse, balinesische Ensemblepraxis, Höranalyse, Forschungslektüre und empirisches Design.
+
+**Brücke zum Master:** Bearbeite M1–M8 einschließlich der Projektanalyse selbstständig; wiederhole Modulo-Arithmetik, Quellenkritik, Stichproben und deskriptive Statistik. M9-L1/L2 vertiefen Bachelor-Methoden, M9-L3/L4 leiten zu Master-Methoden über. Fortgeschrittene Statistik, Fremdsprachen, betreute Feldforschung und eine eigenständige wissenschaftliche Arbeit bleiben weiterführend.
+
 ## Abschluss {#S3}
 
-Bearbeite die letzte Projektlektion. Prüfe Modell, Rechnung, Unsicherheit und Grenzen anhand des Bewertungsrasters; speichere Rohdaten und Auswertung nachvollziehbar. Kein formaler Prüfungsnachweis.
+Bearbeite die Projektlektion [M8-L3](30-M08-L03.md) und die Forschungsübung [M9-L4](30-M09-L04.md). Prüfe Modell, Rechnung, Unsicherheit und Grenzen anhand des Bewertungsrasters; speichere Rohdaten und Auswertung nachvollziehbar. Kein formaler Prüfungsnachweis.
 
 ## Quellen und Rückkehr {#S4}
 
