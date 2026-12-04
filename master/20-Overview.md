@@ -2,9 +2,9 @@
 document_id: university_musicology_de:_index
 series_id: university_musicology_de:_index
 series_part: 2
-document_version: 1.0.1
+document_version: 1.0.3
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Kursübersicht – Musikwissenschaft
 author: Stephan Kühn
 document_type: Kursübersicht
@@ -33,7 +33,7 @@ Kostenloser Selbstlernkurs auf einführendem Hochschulniveau. Kein akkreditierte
 
 ## Lernziele und Umfang {#S2}
 
-9 Module, 28 Lektionen. Musikalische Strukturen analysieren, historische Quellen und kulturelle Kontexte unterscheiden, akustische und digitale Daten interpretieren sowie einen nachvollziehbaren Vergleich erstellen.
+13 Module, 39 Lektionen. Musikalische Strukturen analysieren, historische Quellen und kulturelle Kontexte unterscheiden, akustische und digitale Daten interpretieren sowie einen nachvollziehbaren Vergleich erstellen.
 
 ## Module und Lektionen {#S3}
 
@@ -116,6 +116,31 @@ Bachelor-Vertiefungen und Master-Einstieg: posttonale Analyse, Ensemblegeschicht
 - [M9-L2 – Musikgeschichte und Ensemblepraxis auf Bali](30-M09-L02.md)
 - [M9-L3 – Höranalyse ohne Partitur](30-M09-L03.md)
 - [M9-L4 – Kritische Forschungslektüre und empirisches Design](30-M09-L04.md)
+
+### M10 – Harmonik und digitale Musikanalyse
+
+Nach M2 kann M10-L1 als Bachelor-Vertiefung bearbeitet werden; M10-L2 setzt M7-L2 und das Forschungsdesign M9-L4 voraus. Ergänze das Analyseprojekt durch eine begründete Kadenzanalyse oder eine dokumentierte Evaluation einer Ereigniserkennung.
+
+- [M10-L1 – Tonikalisierung, Modulation und harmonische Mehrdeutigkeit](30-M10-L01.md)
+- [M10-L2 – Music Information Retrieval: Ereignisse und Evaluation](30-M10-L02.md)
+
+### M11 – Tonsatz und Formanalyse
+
+- [M11-L1 – Vierstimmiger Satz und Septakkorde](30-M11-L01.md) – Eine Kadenz im SATB-Satz schreiben und Stimmführungsfehler lokalisieren.
+- [M11-L2 – Dissonanz, Vorhalt und melodische Auszierung](30-M11-L02.md) – Nichtakkordtöne anhand ihrer Vorbereitung, metrischen Lage und Auflösung klassifizieren.
+- [M11-L3 – Zweiteilige und dreiteilige Form, Fuge](30-M11-L03.md) – Formgrenzen aus thematischen und harmonischen Kriterien ableiten und Fugeneinsätze dokumentieren.
+
+### M12 – Musikkulturen in globalen Zusammenhängen
+
+- [M12-L1 – Hindustani und Karnatik: Raga und Tala](30-M12-L01.md) – Raga als melodisches Verhaltenssystem und Tala als zyklischen Bezugsrahmen analysieren.
+- [M12-L2 – Ewe-Ensembles: Rhythmus, Tanz und Interaktion](30-M12-L02.md) – Eine mehrschichtige Zeitstruktur transkribieren und musikalische Rollen im Ensemble unterscheiden.
+- [M12-L3 – Andine Musik: Panflöten, Gemeinschaft und Wandel](30-M12-L03.md) – Klangorganisation und soziale Aufführungszusammenhänge an andinen Aufnahmen getrennt untersuchen.
+
+### M13 – Musiktheater, Medien und Forschungspraxis
+
+- [M13-L1 – Oper und Musikdramaturgie](30-M13-L01.md) – Text, Stimme, Orchester und szenische Handlung als eigenständige Bedeutungsebenen analysieren.
+- [M13-L2 – Musikpsychologie: kontrollierte Hörversuche](30-M13-L02.md) – Ein innerhalb von Personen kontrolliertes Experiment planen und einen gepaarten Unterschied interpretieren.
+- [M13-L3 – Digitale Edition: Varianten und kritischer Apparat](30-M13-L03.md) – Quellenvarianten kollationieren und eine transparente Editionsentscheidung modellieren.
 
 ## Begleitmaterial {#S4}
 

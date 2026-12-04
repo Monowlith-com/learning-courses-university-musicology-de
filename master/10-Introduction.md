@@ -2,9 +2,9 @@
 document_id: university_musicology_de:_introduction
 series_id: university_musicology_de:_index
 series_part: 1
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Einführung – Musikwissenschaft
 author: Stephan Kühn
 document_type: Einführung
@@ -52,6 +52,8 @@ Anwendungen reichen von Editionen und Archiven über Musikvermittlung bis zur Fo
 Akustik und Psychologie erklären physikalische und wahrnehmungsbezogene Aspekte; Geschichte und Anthropologie helfen bei der Deutung von Quellen und sozialen Praktiken. Informatik ermöglicht die algorithmische Erschließung von Musikdaten. Die Fachperspektive verbindet diese Verfahren, ohne den Klang mit seiner kulturellen Bedeutung gleichzusetzen.
 
 Digitale Analysen ergänzen die Arbeit mit Notation und Aufführung. Die Auswahl der Daten, unterschiedliche Notationssysteme und Rechte an Aufnahmen begrenzen jedoch, welche Vergleiche zulässig sind.
+
+Nach M2 kann M10-L1 als Bachelor-Vertiefung bearbeitet werden; M10-L2 setzt M7-L2 und das Forschungsdesign M9-L4 voraus. Ergänze das Analyseprojekt durch eine begründete Kadenzanalyse oder eine dokumentierte Evaluation einer Ereigniserkennung.
 
 ## Kursstart {#S6}
 
